@@ -1,10 +1,10 @@
-\*\*\* Pasos a seguir
+\*\*\* Pasos a seguir *\*\*\
 
-\*\*\* Crear un entorno virtual
+\*\*\* Crear un entorno virtual *\*\*\
 python -m venv venv
 
-\*\*\* Ingresar al entorno virtual
+\*\*\* Ingresar al entorno virtual *\*\*\
 venv\Scripts\activate
 
-\*\*\* Instalar librerías necesarias
+\*\*\* Instalar librerías necesarias *\*\*\
 pip install -r requirements.txt
